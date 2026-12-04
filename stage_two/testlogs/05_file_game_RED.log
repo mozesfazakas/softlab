@@ -1,0 +1,70 @@
+# 05_file_game_RED
+# 2026-12-04T05:04:44Z
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/softlab/stage_two
+plugins: anyio-4.15.1
+collecting ... collected 33 items
+
+tests/test_loader.py::test_load_valid_file PASSED                        [  3%]
+tests/test_loader.py::test_missing_file_raises_clear_error PASSED        [  6%]
+tests/test_loader.py::test_invalid_json_raises_error PASSED              [  9%]
+tests/test_loader.py::test_fewer_than_five_questions_rejected PASSED     [ 12%]
+tests/test_loader.py::test_missing_field_rejected[question] PASSED       [ 15%]
+tests/test_loader.py::test_missing_field_rejected[options] PASSED        [ 18%]
+tests/test_loader.py::test_missing_field_rejected[correct_answer] PASSED [ 21%]
+tests/test_loader.py::test_missing_field_rejected[difficulty] PASSED     [ 24%]
+tests/test_loader.py::test_malformed_question_rejected[bad0] PASSED      [ 27%]
+tests/test_loader.py::test_malformed_question_rejected[bad1] PASSED      [ 30%]
+tests/test_loader.py::test_malformed_question_rejected[bad2] PASSED      [ 33%]
+tests/test_loader.py::test_malformed_question_rejected[bad3] PASSED      [ 36%]
+tests/test_loader.py::test_malformed_question_rejected[bad4] PASSED      [ 39%]
+tests/test_loader.py::test_malformed_question_rejected[bad5] PASSED      [ 42%]
+tests/test_quiz.py::test_correct_answer_is_normalized[B] PASSED          [ 45%]
+tests/test_quiz.py::test_correct_answer_is_normalized[b] PASSED          [ 48%]
+tests/test_quiz.py::test_correct_answer_is_normalized[ b ] PASSED        [ 51%]
+tests/test_quiz.py::test_correct_answer_is_normalized[\tB\n] PASSED      [ 54%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[] PASSED [ 57%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[  ] PASSED [ 60%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[A] PASSED [ 63%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[E] PASSED [ 66%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[Paris] PASSED [ 69%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[bb] PASSED [ 72%]
+tests/test_quiz.py::test_show_question_prints_all_four_options PASSED    [ 75%]
+tests/test_quiz.py::test_each_difficulty_weight[easy-1] PASSED           [ 78%]
+tests/test_quiz.py::test_each_difficulty_weight[medium-2] PASSED         [ 81%]
+tests/test_quiz.py::test_each_difficulty_weight[hard-3] PASSED           [ 84%]
+tests/test_quiz.py::test_incorrect_answers_earn_nothing PASSED           [ 87%]
+tests/test_quiz.py::test_mixed_score_and_rounded_percentage PASSED       [ 90%]
+tests/test_quiz.py::test_percentage_half_rounds_up PASSED                [ 93%]
+tests/test_quiz.py::test_play_quiz_from_file FAILED                      [ 96%]
+tests/test_quiz.py::test_main_reports_bad_file FAILED                    [100%]
+
+=================================== FAILURES ===================================
+___________________________ test_play_quiz_from_file ___________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-4/test_play_quiz_from_file0')
+
+    def test_play_quiz_from_file(tmp_path):
+        import json
+        from unittest.mock import Mock
+    
+>       from quiz import play_quiz
+E       ImportError: cannot import name 'play_quiz' from 'quiz' (/home/user/softlab/stage_two/quiz.py)
+
+tests/test_quiz.py:65: ImportError
+__________________________ test_main_reports_bad_file __________________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-4/test_main_reports_bad_file0')
+capsys = <_pytest.capture.CaptureFixture object at 0x7f1018f20050>
+
+    def test_main_reports_bad_file(tmp_path, capsys):
+>       from quiz import main
+E       ImportError: cannot import name 'main' from 'quiz' (/home/user/softlab/stage_two/quiz.py)
+
+tests/test_quiz.py:86: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_quiz.py::test_play_quiz_from_file - ImportError: cannot imp...
+FAILED tests/test_quiz.py::test_main_reports_bad_file - ImportError: cannot i...
+========================= 2 failed, 31 passed in 0.07s =========================

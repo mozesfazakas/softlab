@@ -1,0 +1,42 @@
+# 04_weighted_score_GREEN
+# 2026-12-04T05:04:38Z
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/softlab/stage_two
+plugins: anyio-4.15.1
+collecting ... collected 31 items
+
+tests/test_loader.py::test_load_valid_file PASSED                        [  3%]
+tests/test_loader.py::test_missing_file_raises_clear_error PASSED        [  6%]
+tests/test_loader.py::test_invalid_json_raises_error PASSED              [  9%]
+tests/test_loader.py::test_fewer_than_five_questions_rejected PASSED     [ 12%]
+tests/test_loader.py::test_missing_field_rejected[question] PASSED       [ 16%]
+tests/test_loader.py::test_missing_field_rejected[options] PASSED        [ 19%]
+tests/test_loader.py::test_missing_field_rejected[correct_answer] PASSED [ 22%]
+tests/test_loader.py::test_missing_field_rejected[difficulty] PASSED     [ 25%]
+tests/test_loader.py::test_malformed_question_rejected[bad0] PASSED      [ 29%]
+tests/test_loader.py::test_malformed_question_rejected[bad1] PASSED      [ 32%]
+tests/test_loader.py::test_malformed_question_rejected[bad2] PASSED      [ 35%]
+tests/test_loader.py::test_malformed_question_rejected[bad3] PASSED      [ 38%]
+tests/test_loader.py::test_malformed_question_rejected[bad4] PASSED      [ 41%]
+tests/test_loader.py::test_malformed_question_rejected[bad5] PASSED      [ 45%]
+tests/test_quiz.py::test_correct_answer_is_normalized[B] PASSED          [ 48%]
+tests/test_quiz.py::test_correct_answer_is_normalized[b] PASSED          [ 51%]
+tests/test_quiz.py::test_correct_answer_is_normalized[ b ] PASSED        [ 54%]
+tests/test_quiz.py::test_correct_answer_is_normalized[\tB\n] PASSED      [ 58%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[] PASSED [ 61%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[  ] PASSED [ 64%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[A] PASSED [ 67%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[E] PASSED [ 70%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[Paris] PASSED [ 74%]
+tests/test_quiz.py::test_wrong_blank_or_invalid_answer_is_incorrect[bb] PASSED [ 77%]
+tests/test_quiz.py::test_show_question_prints_all_four_options PASSED    [ 80%]
+tests/test_quiz.py::test_each_difficulty_weight[easy-1] PASSED           [ 83%]
+tests/test_quiz.py::test_each_difficulty_weight[medium-2] PASSED         [ 87%]
+tests/test_quiz.py::test_each_difficulty_weight[hard-3] PASSED           [ 90%]
+tests/test_quiz.py::test_incorrect_answers_earn_nothing PASSED           [ 93%]
+tests/test_quiz.py::test_mixed_score_and_rounded_percentage PASSED       [ 96%]
+tests/test_quiz.py::test_percentage_half_rounds_up PASSED                [100%]
+
+============================== 31 passed in 0.05s ==============================

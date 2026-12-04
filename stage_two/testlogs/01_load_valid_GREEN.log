@@ -1,0 +1,12 @@
+# 01_load_valid_GREEN
+# 2026-12-04T05:04:07Z
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/softlab/stage_two
+plugins: anyio-4.15.1
+collecting ... collected 1 item
+
+tests/test_loader.py::test_load_valid_file PASSED                        [100%]
+
+============================== 1 passed in 0.01s ===============================
