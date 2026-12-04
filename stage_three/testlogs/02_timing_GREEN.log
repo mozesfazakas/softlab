@@ -1,0 +1,32 @@
+# 02_timing_GREEN
+# 2026-12-04T05:05:16Z
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/softlab/stage_three
+plugins: anyio-4.15.1
+collecting ... collected 21 items
+
+tests/test_loader.py::test_load_valid_file PASSED                        [  4%]
+tests/test_loader.py::test_missing_file_raises_clear_error PASSED        [  9%]
+tests/test_loader.py::test_invalid_json_raises_error PASSED              [ 14%]
+tests/test_loader.py::test_fewer_than_five_questions_rejected PASSED     [ 19%]
+tests/test_loader.py::test_missing_field_rejected[question] PASSED       [ 23%]
+tests/test_loader.py::test_missing_field_rejected[options] PASSED        [ 28%]
+tests/test_loader.py::test_missing_field_rejected[correct_answer] PASSED [ 33%]
+tests/test_loader.py::test_missing_field_rejected[difficulty] PASSED     [ 38%]
+tests/test_loader.py::test_malformed_question_rejected[bad0] PASSED      [ 42%]
+tests/test_loader.py::test_malformed_question_rejected[bad1] PASSED      [ 47%]
+tests/test_loader.py::test_malformed_question_rejected[bad2] PASSED      [ 52%]
+tests/test_loader.py::test_malformed_question_rejected[bad3] PASSED      [ 57%]
+tests/test_loader.py::test_malformed_question_rejected[bad4] PASSED      [ 61%]
+tests/test_loader.py::test_malformed_question_rejected[bad5] PASSED      [ 66%]
+tests/test_quiz.py::test_shuffle_contains_every_question_once PASSED     [ 71%]
+tests/test_quiz.py::test_shuffle_changes_order_and_keeps_pool_intact PASSED [ 76%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[ a -True] PASSED [ 80%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[B-False] PASSED [ 85%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[-False] PASSED [ 90%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[zz-False] PASSED [ 95%]
+tests/test_quiz.py::test_timer_starts_after_choices_are_shown PASSED     [100%]
+
+============================== 21 passed in 0.05s ==============================

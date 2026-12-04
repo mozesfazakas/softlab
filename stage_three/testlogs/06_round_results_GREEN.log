@@ -1,0 +1,41 @@
+# 06_round_results_GREEN
+# 2026-12-04T05:05:53Z
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/softlab/stage_three
+plugins: anyio-4.15.1
+collecting ... collected 30 items
+
+tests/test_loader.py::test_load_valid_file PASSED                        [  3%]
+tests/test_loader.py::test_missing_file_raises_clear_error PASSED        [  6%]
+tests/test_loader.py::test_invalid_json_raises_error PASSED              [ 10%]
+tests/test_loader.py::test_fewer_than_five_questions_rejected PASSED     [ 13%]
+tests/test_loader.py::test_missing_field_rejected[question] PASSED       [ 16%]
+tests/test_loader.py::test_missing_field_rejected[options] PASSED        [ 20%]
+tests/test_loader.py::test_missing_field_rejected[correct_answer] PASSED [ 23%]
+tests/test_loader.py::test_missing_field_rejected[difficulty] PASSED     [ 26%]
+tests/test_loader.py::test_malformed_question_rejected[bad0] PASSED      [ 30%]
+tests/test_loader.py::test_malformed_question_rejected[bad1] PASSED      [ 33%]
+tests/test_loader.py::test_malformed_question_rejected[bad2] PASSED      [ 36%]
+tests/test_loader.py::test_malformed_question_rejected[bad3] PASSED      [ 40%]
+tests/test_loader.py::test_malformed_question_rejected[bad4] PASSED      [ 43%]
+tests/test_loader.py::test_malformed_question_rejected[bad5] PASSED      [ 46%]
+tests/test_quiz.py::test_shuffle_contains_every_question_once PASSED     [ 50%]
+tests/test_quiz.py::test_shuffle_changes_order_and_keeps_pool_intact PASSED [ 53%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[ a -True] PASSED [ 56%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[B-False] PASSED [ 60%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[-False] PASSED [ 63%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[zz-False] PASSED [ 66%]
+tests/test_quiz.py::test_timer_starts_after_choices_are_shown PASSED     [ 70%]
+tests/test_quiz.py::test_average_includes_incorrect_answers PASSED       [ 73%]
+tests/test_quiz.py::test_only_correct_and_strictly_faster_answers_are_fast PASSED [ 76%]
+tests/test_quiz.py::test_pool_removes_eligible_when_enough_remain PASSED [ 80%]
+tests/test_quiz.py::test_pool_removal_leaving_exactly_five_is_allowed PASSED [ 83%]
+tests/test_quiz.py::test_pool_never_drops_below_five PASSED              [ 86%]
+tests/test_quiz.py::test_pool_of_five_keeps_everything PASSED            [ 90%]
+tests/test_quiz.py::test_next_weights PASSED                             [ 93%]
+tests/test_quiz.py::test_score_round_uses_given_weights PASSED           [ 96%]
+tests/test_quiz.py::test_play_round_asks_each_question_once_and_shows_results PASSED [100%]
+
+============================== 30 passed in 0.06s ==============================

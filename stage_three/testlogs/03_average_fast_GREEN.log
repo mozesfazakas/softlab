@@ -1,0 +1,34 @@
+# 03_average_fast_GREEN
+# 2026-12-04T05:05:24Z
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/softlab/stage_three
+plugins: anyio-4.15.1
+collecting ... collected 23 items
+
+tests/test_loader.py::test_load_valid_file PASSED                        [  4%]
+tests/test_loader.py::test_missing_file_raises_clear_error PASSED        [  8%]
+tests/test_loader.py::test_invalid_json_raises_error PASSED              [ 13%]
+tests/test_loader.py::test_fewer_than_five_questions_rejected PASSED     [ 17%]
+tests/test_loader.py::test_missing_field_rejected[question] PASSED       [ 21%]
+tests/test_loader.py::test_missing_field_rejected[options] PASSED        [ 26%]
+tests/test_loader.py::test_missing_field_rejected[correct_answer] PASSED [ 30%]
+tests/test_loader.py::test_missing_field_rejected[difficulty] PASSED     [ 34%]
+tests/test_loader.py::test_malformed_question_rejected[bad0] PASSED      [ 39%]
+tests/test_loader.py::test_malformed_question_rejected[bad1] PASSED      [ 43%]
+tests/test_loader.py::test_malformed_question_rejected[bad2] PASSED      [ 47%]
+tests/test_loader.py::test_malformed_question_rejected[bad3] PASSED      [ 52%]
+tests/test_loader.py::test_malformed_question_rejected[bad4] PASSED      [ 56%]
+tests/test_loader.py::test_malformed_question_rejected[bad5] PASSED      [ 60%]
+tests/test_quiz.py::test_shuffle_contains_every_question_once PASSED     [ 65%]
+tests/test_quiz.py::test_shuffle_changes_order_and_keeps_pool_intact PASSED [ 69%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[ a -True] PASSED [ 73%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[B-False] PASSED [ 78%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[-False] PASSED [ 82%]
+tests/test_quiz.py::test_ask_question_records_elapsed_time[zz-False] PASSED [ 86%]
+tests/test_quiz.py::test_timer_starts_after_choices_are_shown PASSED     [ 91%]
+tests/test_quiz.py::test_average_includes_incorrect_answers PASSED       [ 95%]
+tests/test_quiz.py::test_only_correct_and_strictly_faster_answers_are_fast PASSED [100%]
+
+============================== 23 passed in 0.05s ==============================
